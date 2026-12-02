@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Vivedepa Grupo Inmobiliario S.A.C. — Propiedades verificadas legal y estructuralmente en Lima, Perú. Compra o alquila departamentos, casas y oficinas con respaldo de abogados e ingenieros civiles." />
+  <meta name="theme-color" content="#0B2545" />
+  <title>Vivedepa | Propiedades Verificadas Legal y Estructuralmente en Lima</title>
+
+  <link rel="icon" type="image/png" href="./logo_transp.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- ====================== HEADER ====================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="./index.html" class="brand" aria-label="Vivedepa Grupo Inmobiliario - Inicio">
+        <img src="./logo_transp.png" alt="Vivedepa Grupo Inmobiliario S.A.C." class="brand__logo" width="170" height="58" />
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a href="./index.html" class="nav__link nav__link--active" aria-current="page">Inicio</a></li>
+          <li><a href="./propiedades.html" class="nav__link">Propiedades</a></li>
+          <li><a href="#verificacion" class="nav__link">Verificación</a></li>
+          <li><a href="#contacto" class="nav__link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="https://wa.me/51987654321?text=Hola%20Vivedepa%2C%20quisiera%20recibir%20asesor%C3%ADa%20sobre%20sus%20propiedades%20verificadas%20en%20Lima."
+           class="btn btn--whatsapp btn--pill btn--sm"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Contactar a un asesor por WhatsApp">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+          </svg>
+          <span class="header__wa-label">WhatsApp Directo</span>
+        </a>
+
+        <button class="nav__toggle" id="navToggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="navMobile">
+          <span class="nav__toggle-bar"></span>
+          <span class="nav__toggle-bar"></span>
+          <span class="nav__toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="nav__mobile" id="navMobile" hidden>
+      <ul class="nav__mobile-list">
+        <li><a href="./index.html" class="nav__mobile-link" aria-current="page">Inicio</a></li>
+        <li><a href="./propiedades.html" class="nav__mobile-link">Propiedades</a></li>
+        <li><a href="#verificacion" class="nav__mobile-link">Verificación Legal y Estructural</a></li>
+        <li><a href="#contacto" class="nav__mobile-link">Contacto</a></li>
+      </ul>
+      <div class="nav__mobile-cta">
+        <a href="./propiedades.html" class="btn btn--primary btn--block">Explorar Catálogo</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ====================== HERO ====================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__media" aria-hidden="true">
+        <div class="hero__image"></div>
+        <div class="hero__overlay"></div>
+        <div class="hero__grid-pattern"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="hero__eyebrow">
+            <span class="hero__eyebrow-dot" aria-hidden="true"></span>
+            Inmobiliaria Verificada en Lima, Perú
+          </span>
+
+          <h1 id="hero-title" class="hero__title">
+            Propiedades verificadas <span>legal y estructuralmente</span>
+          </h1>
+
+          <p class="hero__subtitle">
+            Invierte o alquila con respaldo total. Cada departamento, casa u oficina publicada en Vivedepa pasa por una auditoría legal en SUNARP y una inspección técnica por ingenieros civiles.
+          </p>
+
+          <ul class="hero__badges" aria-label="Garantías Vivedepa">
+            <li class="hero__badge">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" /><polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              <span>Partida SUNARP saneada</span>
+            </li>
+            <li class="hero__badge">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" /><polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              <span>Inspección estructural</span>
+            </li>
+            <li class="hero__badge">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" /><polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              <span>Cero costos ocultos</span>
+            </li>
+          </ul>
+
+          <div class="hero__metrics" aria-label="Indicadores de confianza">
+            <div>
+              <span class="hero__metric-value">100%</span>
+              <span class="hero__metric-label">Inmuebles auditados</span>
+            </div>
+            <div>
+              <span class="hero__metric-value">2 Filtros</span>
+              <span class="hero__metric-label">Legal y estructural</span>
+            </div>
+            <div>
+              <span class="hero__metric-value">Lima Top</span>
+              <span class="hero__metric-label">Distritos seleccionados</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Buscador rápido -->
+        <form class="search-card" id="searchForm" aria-label="Buscador rápido de propiedades" novalidate>
+          <div class="search-card__header">
+            <h2 class="search-card__title">Encuentra tu inmueble</h2>
+            <span class="search-card__tag">100% Verificado</span>
+          </div>
+
+          <div class="search-card__grid">
+            <div class="field">
+              <label for="distrito" class="field__label">Distrito</label>
+              <select id="distrito" name="distrito" class="field__select">
+                <option value="">Todos los distritos</option>
+                <option value="Miraflores">Miraflores</option>
+                <option value="San Isidro">San Isidro</option>
+                <option value="Surco">Surco</option>
+                <option value="Barranco">Barranco</option>
+                <option value="La Molina">La Molina</option>
+                <option value="San Borja">San Borja</option>
+                <option value="Jesús María">Jesús María</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="tipo" class="field__label">Tipo de Inmueble</label>
+              <select id="tipo" name="tipo" class="field__select">
+                <option value="">Todos los tipos</option>
+                <option value="Departamento">Departamento</option>
+                <option value="Casa">Casa</option>
+                <option value="Oficina">Oficina</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="operacion" class="field__label">Operación</label>
+              <select id="operacion" name="operacion" class="field__select">
+                <option value="">Comprar o Alquilar</option>
+                <option value="comprar">Comprar</option>
+                <option value="alquilar">Alquilar</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="precio" class="field__label">Presupuesto Máximo</label>
+              <select id="precio" name="precio" class="field__select">
+                <option value="">Sin límite</option>
+                <option value="500000">Hasta S/ 500,000</option>
+                <option value="1000000">Hasta S/ 1,000,000</option>
+                <option value="1800000">Hasta S/ 1,800,000</option>
+                <option value="2500000">Hasta S/ 2,500,000</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--lg btn--block">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <span>Buscar Propiedades Verificadas</span>
+          </button>
+
+          <p class="search-card__note">Todos los resultados incluyen sello de verificación legal y estructural.</p>
+        </form>
+      </div>
+
+      <div class="hero__wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+          <path d="M0,28 C360,62 1080,0 1440,34 L1440,60 L0,60 Z" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ====================== PROPIEDADES DESTACADAS ====================== -->
+    <section class="featured section" id="propiedades" aria-labelledby="featured-title">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__eyebrow">Catálogo en Lima</span>
+          <h2 id="featured-title" class="section__title">Propiedades Verificadas Destacadas</h2>
+          <p class="section__subtitle">
+            Cada inmueble cuenta con documentación saneada y evaluación estructural aprobada. Consulta directamente por WhatsApp con un clic.
+          </p>
+        </header>
+
+        <div class="properties-grid" id="propertiesGrid" aria-live="polite" aria-busy="true">
+          <!-- Renderizado dinámicamente desde db.json por main.js -->
+        </div>
+
+        <div class="section__action">
+          <a href="./propiedades.html" class="btn btn--navy btn--lg">
+            <span>Explorar Todo el Catálogo</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== PROCESO DE VERIFICACIÓN ====================== -->
+    <section class="verification section" id="verificacion" aria-labelledby="verification-title">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__eyebrow">Sello de Garantía Vivedepa</span>
+          <h2 id="verification-title" class="section__title">¿Cómo Verificamos Cada Propiedad?</h2>
+          <p class="section__subtitle">
+            Antes de publicar un inmueble en Lima, nuestro equipo multidisciplinario ejecuta un protocolo riguroso para proteger tu patrimonio.
+          </p>
+        </header>
+
+        <div class="verification__steps">
+          <article class="step-card" data-animate>
+            <div class="step-card__head">
+              <div class="step-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3v18" /><path d="M5 8h14" />
+                  <path d="M5 8l-3 7a4 4 0 0 0 6 0z" />
+                  <path d="M19 8l3 7a4 4 0 0 1-6 0z" />
+                  <path d="M9 21h6" />
+                </svg>
+              </div>
+              <span class="step-card__num">Paso 01 · Legal</span>
+            </div>
+            <h3 class="step-card__title">Auditoría Legal SUNARP</h3>
+            <p class="step-card__desc">
+              Abogados inmobiliarios especializados validan el título de propiedad, cargas, gravámenes e impuestos municipales al día.
+            </p>
+            <ul class="step-card__checks">
+              <li>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span>Partida registral vigente y saneada</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span>Libre de hipotecas o embargos ocultos</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span>PU, HR y arbitrios verificados</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="step-card" data-animate>
+            <div class="step-card__head">
+              <div class="step-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1z" />
+                  <path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5" />
+                  <path d="M4 15v-3a6 6 0 0 1 6-6" />
+                  <path d="M14 6a6 6 0 0 1 6 6v3" />
+                </svg>
+              </div>
+              <span class="step-card__num">Paso 02 · Estructural</span>
+            </div>
+            <h3 class="step-card__title">Evaluación Estructural</h3>
+            <p class="step-card__desc">
+              Ingenieros civiles inspeccionan in situ la calidad constructiva, instalaciones críticas y estado real del edificio o vivienda.
+            </p>
+            <ul class="step-card__checks">
+              <li>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span>Revisión estructural y sismorresistente</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span>Redes eléctricas, agua y drenaje</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span>Metraje real verificado en sitio</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="step-card" data-animate>
+            <div class="step-card__head">
+              <div class="step-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <path d="M9 12l2 2 4-4" />
+                </svg>
+              </div>
+              <span class="step-card__num">Paso 03 · Cierre</span>
+            </div>
+            <h3 class="step-card__title">Cierre Seguro y Transparente</h3>
+            <p class="step-card__desc">
+              Te acompañamos desde la visita hasta la firma de minuta, escritura pública o contrato de alquiler, sin sorpresas ni comisiones ocultas.
+            </p>
+            <ul class="step-card__checks">
+              <li>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span>Informe de verificación antes de separar</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span>Acompañamiento notarial y bancario</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span>Atención directa con asesores en Lima</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Banner de conversión -->
+        <div class="seal-banner" data-animate>
+          <div class="seal-banner__content">
+            <span class="seal-banner__badge">Asesoría Inmobiliaria en Lima</span>
+            <h3 class="seal-banner__title">¿Quieres agendar una visita o validar un inmueble?</h3>
+            <p class="seal-banner__desc">
+              Conversa hoy con un asesor de Vivedepa por WhatsApp y recibe opciones filtradas según tu presupuesto y distrito ideal.
+            </p>
+          </div>
+          <div class="seal-banner__actions">
+            <a href="https://wa.me/51987654321?text=Hola%20Vivedepa%2C%20deseo%20agendar%20una%20asesor%C3%ADa%20para%20encontrar%20una%20propiedad%20verificada%20en%20Lima."
+               class="btn btn--whatsapp btn--lg"
+               target="_blank"
+               rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+              </svg>
+              <span>Hablar por WhatsApp</span>
+            </a>
+            <a href="./propiedades.html" class="btn btn--outline-light btn--lg">Ver Catálogo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== ALERTAS / NEWSLETTER ====================== -->
+    <section class="newsletter section" id="contacto" aria-labelledby="newsletter-title">
+      <div class="container">
+        <div class="newsletter__card">
+          <div class="newsletter__content">
+            <h2 id="newsletter-title" class="newsletter__title">Recibe alertas de nuevas propiedades verificadas</h2>
+            <p class="newsletter__subtitle">
+              Entérate primero cuando ingresemos departamentos, casas u oficinas auditadas en Miraflores, San Isidro, Surco, Barranco y más.
+            </p>
+          </div>
+
+          <form class="newsletter__form" id="newsletterForm" novalidate>
+            <div class="newsletter__input-group">
+              <div class="newsletter__input-wrap">
+                <label for="newsletterEmail" class="sr-only">Correo electrónico</label>
+                <span class="newsletter__input-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                </span>
+                <input type="email"
+                       id="newsletterEmail"
+                       name="email"
+                       class="newsletter__input"
+                       placeholder="tu@correo.com"
+                       required
+                       autocomplete="email"
+                       aria-required="true"
+                       aria-describedby="newsletterError" />
+              </div>
+              <button type="submit" class="btn btn--primary">Suscribirme</button>
+            </div>
+            <p class="newsletter__error" id="newsletterError" role="alert" aria-live="assertive"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================== FOOTER ====================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <a href="./index.html" class="footer__brand-pill" aria-label="Vivedepa Grupo Inmobiliario - Inicio">
+            <img src="./logo_transp.png" alt="Vivedepa Grupo Inmobiliario S.A.C." class="footer__logo" width="145" height="46" />
+          </a>
+          <p class="footer__tagline">
+            Propiedades verificadas legal y estructuralmente en los principales distritos de Lima Metropolitana.
+          </p>
+          <ul class="footer__contact-list">
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>Av. Javier Prado Este 1234, San Isidro, Lima</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" /><polyline points="22,6 12,13 2,6" />
+              </svg>
+              <a href="mailto:info@vivedepa.com">info@vivedepa.com</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <a href="tel:+51987654321">+51 987 654 321</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__title">Navegación</h3>
+          <ul class="footer__list">
+            <li><a href="./index.html" class="footer__link">Inicio</a></li>
+            <li><a href="./propiedades.html" class="footer__link">Catálogo de Propiedades</a></li>
+            <li><a href="./propiedades.html?operacion=comprar" class="footer__link">Propiedades en Venta</a></li>
+            <li><a href="./propiedades.html?operacion=alquilar" class="footer__link">Propiedades en Alquiler</a></li>
+            <li><a href="#verificacion" class="footer__link">Proceso de Verificación</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__title">Distritos en Lima</h3>
+          <ul class="footer__list">
+            <li><a href="./propiedades.html?distrito=Miraflores" class="footer__link">Miraflores</a></li>
+            <li><a href="./propiedades.html?distrito=San+Isidro" class="footer__link">San Isidro</a></li>
+            <li><a href="./propiedades.html?distrito=Surco" class="footer__link">Surco</a></li>
+            <li><a href="./propiedades.html?distrito=Barranco" class="footer__link">Barranco</a></li>
+            <li><a href="./propiedades.html?distrito=La+Molina" class="footer__link">La Molina</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__title">Atención y Respaldo</h3>
+          <a href="https://wa.me/51987654321?text=Hola%20Vivedepa%2C%20necesito%20informaci%C3%B3n%20sobre%20el%20Libro%20de%20Reclamaciones."
+             class="reclamaciones"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Libro de Reclamaciones - Código de Protección al Consumidor">
+            <span class="reclamaciones__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="9" y1="13" x2="15" y2="13" />
+                <line x1="9" y1="17" x2="15" y2="17" />
+              </svg>
+            </span>
+            <span class="reclamaciones__text">
+              <strong>Libro de Reclamaciones</strong>
+              <small>Código de Protección al Consumidor</small>
+            </span>
+          </a>
+
+          <div class="footer__social">
+            <a href="https://wa.me/51987654321" class="footer__social-link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de Vivedepa">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+              </svg>
+            </a>
+            <a href="mailto:info@vivedepa.com" class="footer__social-link" aria-label="Correo de Vivedepa">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" /><polyline points="22,6 12,13 2,6" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 Vivedepa Grupo Inmobiliario S.A.C. — Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====================== MODAL DE DETALLE ====================== -->
+  <div class="modal" id="propertyModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog" tabindex="-1">
+      <button type="button" class="modal__close" id="modalCloseBtn" aria-label="Cerrar detalle de propiedad" data-modal-close>
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <div class="modal__content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true" hidden>
+    <span class="toast__message" id="toastMessage"></span>
+  </div>
+
+  <script src="./main.js" defer></script>
+</body>
+</html>
